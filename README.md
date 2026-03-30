@@ -25,7 +25,7 @@ PyTorch is optional — the full neural backends (BiLSTM, normalising flow, dila
 
 ```bash
 git clone https://github.com/amkhan-code/epinet.git
-cd EpiNet
+cd epinet
 ```
 
 **2. Install dependencies**
