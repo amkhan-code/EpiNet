@@ -1,0 +1,11 @@
+EpiNet alert summary
+Generated: 2026-03-30T01:05:32.848393
+Input:     data/example_alpha_england.csv
+
+EpiNet result
+  epsilon = 1.427 (95% CI 0.937–2.030)
+  SI mean = 9.2 days
+  Alert: watch (score 0.50)
+  Runtime: 17.03s  |  Gibbs  |  Converged: True
+
+CONCLUSION: Unclear — credible interval includes 1.0. Collect more data.
