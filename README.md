@@ -406,3 +406,8 @@ If you use EpiNet, please cite the underlying method:
 > Bhatia S, Wardle J, Nash RK, Nouvellet P, Cori A. (2023).
 > *Extending EpiEstim to estimate the transmission advantage of pathogen variants in real-time: SARS-CoV-2 as a case-study.*
 > Epidemics 44, 100692. https://doi.org/10.1016/j.epidem.2023.100692
+
+## Roadmap
+- [ ] FastAPI microservice wrapper (in development)
+- [ ] Docker containerisation
+- [ ] Celery job queue for async inference
