@@ -1,6 +1,5 @@
 # EpiNet
 
-[![CI](https://github.com/YOUR_USERNAME/epinet/actions/workflows/tests.yml/badge.svg)](https://github.com/YOUR_USERNAME/epinet/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-blue)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
